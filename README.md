@@ -84,14 +84,6 @@ The analytical engine calculates three primary fairness dimensions:
 
 ---
 
-## Contributing
-
-We strictly follow **SDE-style structured commits** (Conventional Commits). Please ensure your code adheres to:
-- **CamelCase** for all Frontend TypeScript variables and components.
-- **Snake_case** for all Backend Python logic and dataframes.
-- **Math Integrity**: Always incorporate safety checks to handle empty groups or division-by-zero scenarios gracefully during metric processing.
-
----
 
 ## License
 MIT License - Full-Stack Ethical Auditing Framework.
